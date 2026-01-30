@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WebMic Studio | Invitaciones + Community + Web</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800;900&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#">
+        <span class="brand__mark"></span>
+        <span>WebMic Studio</span>
+      </a>
+
+      <nav class="topnav">
+        <a class="pilllink" href="#portfolio">Portfolio</a>
+        <a class="pilllink" href="#community">Community</a>
+        <a class="pilllink" href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="topbar__actions">
+        <a class="iconbtn" id="igBtn" href="#" target="_blank" rel="noreferrer">IG</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div>
+        <div class="kicker">Invitaciones web interactivas + servicios digitales</div>
+        <h1>Diseños <span class="grad">premium</span> para eventos y marcas</h1>
+        <p class="lead">
+          Invitaciones con cuenta regresiva, mapa, RSVP y galería ✨
+          <br/>También gestionamos Instagram como <b>Community Manager</b> y hacemos <b>Desarrollo Web</b>.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#portfolio">Ver portfolio</a>
+          <a class="btn btn--ghost" href="#contacto">Pedir presupuesto</a>
+        </div>
+
+        <div class="trust">
+          <div class="trust__item">
+            <span class="trust__num">Diseños</span>
+            <span class="trust__txt">modernos y elegantes</span>
+          </div>
+          <div class="trust__item">
+            <span class="trust__num">Contenido</span>
+            <span class="trust__txt">estrategia + estética</span>
+          </div>
+          <div class="trust__item">
+            <span class="trust__num">Web</span>
+            <span class="trust__txt">landing lista para vender</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="hero__showcase">
+        <div class="mock">
+          <div class="mock__top"></div>
+          <div class="mock__body">
+            <div class="mock__line w80"></div>
+            <div class="mock__line w70"></div>
+            <div class="mock__line w90"></div>
+            <div class="mock__btn"></div>
+          </div>
+        </div>
+        <div class="hero__note">Tip: elegí una categoría y abrí demos ✨</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section section--soft" id="portfolio">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Portfolio por modelo</h2>
+        <p>Elegí la categoría y buscá por nombre/tags.</p>
+      </div>
+
+      <!-- Model buttons -->
+      <div class="modelbar">
+        <button class="modelbtn is-active" data-model="quince">15</button>
+        <button class="modelbtn" data-model="boda">Bodas</button>
+        <button class="modelbtn" data-model="cumple">Cumples</button>
+        <button class="modelbtn" data-model="otros">Otros</button>
+        <button class="modelbtn" data-model="community">Community</button>
+        <button class="modelbtn" data-model="web">Desarrollo web</button>
+      </div>
+
+      <!-- Search -->
+      <div class="searchline">
+        <input id="q" type="search" placeholder="Buscar por nombre, tags o descripción…" />
+      </div>
+
+      <!-- Grid -->
+      <section class="grid" id="grid"></section>
+
+      <div class="empty" id="empty" hidden>
+        <h3>No encontré resultados 😅</h3>
+        <p>Probá con otro texto o cambiá la categoría.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY MANAGER (SECCIÓN) -->
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="section__head">
+        <h2>Community Manager</h2>
+        <p>Gestión de Instagram para marcas y emprendedores. Estrategia + estética + contenido.</p>
+      </div>
+
+      <div class="cards">
+        <div class="info">
+          <h3>Qué incluye</h3>
+          <ul>
+            <li>Estrategia + objetivos</li>
+            <li>Calendario mensual</li>
+            <li>Diseño de piezas (feed + stories)</li>
+            <li>Copy + hashtags</li>
+            <li>Reporte básico + mejoras</li>
+          </ul>
+        </div>
+
+        <div class="info">
+          <h3>Modo de trabajo</h3>
+          <ul>
+            <li>Brief inicial + referencias</li>
+            <li>Propuesta estética</li>
+            <li>Entrega semanal de contenido</li>
+            <li>Revisión y ajustes</li>
+            <li>Seguimiento mensual</li>
+          </ul>
+        </div>
+
+        <div class="info">
+          <h3>Ideal para</h3>
+          <ul>
+            <li>Emprendedores</li>
+            <li>Marcas personales</li>
+            <li>Servicios (viajes, diseño, comida)</li>
+            <li>Negocios locales</li>
+            <li>Tiendas online</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cta-strip">
+        <div>
+          <div style="font-weight:1000">¿Querés que analice tu Instagram y te proponga un plan?</div>
+          <div class="muted">Completá el formulario y te respondemos por WhatsApp.</div>
+        </div>
+        <a class="btn btn--primary" href="#contacto">Pedir info</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section class="section section--soft" id="contacto">
+    <div class="wrap contact">
+      <div class="contact__copy">
+        <h2>Contacto</h2>
+        <p class="muted" style="line-height:1.7">
+          Contanos qué necesitás y te respondemos con opciones y precios.
+        </p>
+
+        <div class="faq">
+          <details>
+            <summary>¿Cuánto tarda?</summary>
+            <p>Depende del servicio/modelo y cambios. Te pasamos tiempos al recibir tu pedido.</p>
+          </details>
+          <details>
+            <summary>¿Se puede personalizar todo?</summary>
+            <p>Sí: colores, tipografías, fotos, secciones, textos y botones.</p>
+          </details>
+        </div>
+      </div>
+
+      <!-- ✅ FORM DINÁMICO -->
+      <form class="form" id="leadForm">
+  <div id="formFields"></div>
+
+  <button class="btn btn--primary btn--wide" type="submit">Enviar por WhatsApp</button>
+  <p class="small muted" id="helpText">Al enviar, se abre WhatsApp con el mensaje listo 🙂</p>
+</form>
+
+
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-close="1"></div>
+
+    <div class="modal__panel">
+      <button class="modal__close" data-close="1" aria-label="Cerrar">✕</button>
+
+      <div class="modal__head">
+        <div>
+          <div class="badge" id="modalCat">—</div>
+          <h3 style="margin:10px 0 6px" id="modalTitle">—</h3>
+          <p class="muted" style="margin:0" id="modalDesc">—</p>
+        </div>
+      </div>
+
+      <div class="tags" id="modalTags"></div>
+
+      <div class="modal__actions">
+        <a class="btn btn--primary" id="modalLink" href="#" target="_blank" rel="noreferrer">Abrir</a>
+        <button class="btn btn--ghost" id="copyBtn" type="button">Copiar link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP FAB -->
+  <a class="fab" id="fabWa" href="#" target="_blank" rel="noreferrer">WA</a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <div>© <span id="year"></span> WebMic Studio</div>
+      <div class="muted">Hecho con ✨</div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
