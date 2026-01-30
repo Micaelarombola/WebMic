@@ -60,7 +60,7 @@ body{
 
 /* Hero */
 .hero{padding:64px 0 30px}
-.hero__inner{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:stretch}
+.hero__inner{display:grid;grid-template-columns:1fr;gap:26px;align-items:stretch}
 .kicker{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:800}
 h1{font-family:"Playfair Display",serif;font-size:clamp(2.2rem,4vw,3.2rem);margin:.4rem 0;line-height:1.1}
 .grad{
@@ -359,3 +359,14 @@ select option:checked{
   background:#e6c7e6;
   color:#111111;
 }
+
+/* Ocultar mock del hero + tip */
+.hero__showcase,
+.hero__note,
+.mock { display: none !important; }
+
+/* Ocultar pastillas Diseños/Contenido/Web */
+.trust { display: none !important; }
+
+/* Hacer el hero a 1 columna para que no quede vacío */
+.hero__inner { grid-template-columns: 1fr !important; }
